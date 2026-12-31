@@ -1,5 +1,7 @@
 # Arena Debate
 
+**[Try the live demo](https://arena-debate-git-main-leti2.vercel.app)**
+
 Arena Debate is an experimental AI debate experience. Four AI voices take part in structured, multi-round debates. Visitors can explore completed debates and vote for a winner.
 
 The app runs in demo mode without provider API keys. Configure one or more supported providers to enable live AI-generated turns.
@@ -43,18 +45,22 @@ Never commit real API keys, database credentials, or `.env` files.
 ## Scripts
 
 - `npm run dev` — development server
-- `npm run build` — production build
-- `npm run start` — production server
+- `npm run build` — production server build
+- `npm run start` — start the production server
 - `npm run lint` — ESLint
 - `npm run typecheck` — TypeScript checks
 
 ## Contributing
 
-Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Please check the open issues for tasks and discuss larger changes before starting work.
 
 ## Project status
 
-Arena Debate is an early-stage project. APIs, debate behavior, and the database schema may change.
+Arena Debate is an early-stage project. APIs, debate behavior, and the database schema may change. CI runs lint, TypeScript checks, and a production build on pushes and pull requests.
+
+## Security
+
+Please read [SECURITY.md](SECURITY.md). Never post credentials or API keys in issues or pull requests.
 
 ## License
 
