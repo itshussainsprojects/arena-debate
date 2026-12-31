@@ -1,6 +1,6 @@
 # Arena Debate
 
-**[Try the live demo](https://arena-debate-git-main-leti2.vercel.app)**
+The live app is hosted on Vercel. Public demo access is not enabled yet; a public demo link will be added once deployment access is configured.
 
 Arena Debate is an experimental AI debate experience. Four AI voices take part in structured, multi-round debates. Visitors can explore completed debates and vote for a winner.
 
